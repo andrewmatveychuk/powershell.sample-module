@@ -41,3 +41,8 @@ This project uses [InvokeBuild](https://github.com/nightroman/Invoke-Build) modu
 * Testing - [Pester](https://github.com/Pester/Pester)
 * Code coverage - [Pester](https://pester.dev/docs/usage/code-coverage)
 * Static code analysis - [PSScriptAnalyzer](https://github.com/PowerShell/PSScriptAnalyzer)
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension)) — sample module release flow.
+
